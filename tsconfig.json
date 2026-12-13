@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2022",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "incremental": true,
+    "tsBuildInfoFile": "./node_modules/.cache/seo-api.tsbuildinfo",
+    "skipLibCheck": true,
+    "strict": true,
+    "strictPropertyInitialization": false,
+    "paths": {
+      "@common/*": ["./libs/common/src/*"],
+      "@infrastructure/*": ["./libs/infrastructure/src/*"],
+      "@modules/*": ["./libs/modules/src/*"],
+      "@integrations/*": ["./libs/integrations/src/*"]
+    }
+  },
+  "include": ["apps/**/*.ts", "libs/**/*.ts", "prisma/**/*.ts", "tests/**/*.ts"],
+  "exclude": ["node_modules", "dist", "apps/web"]
+}
